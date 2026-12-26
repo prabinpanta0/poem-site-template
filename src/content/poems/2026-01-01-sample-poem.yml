@@ -1,0 +1,9 @@
+title: 'Sample poem (replace or delete me)'
+body: |-
+  This is a sample poem that ships with the template.
+  Edit it in the dashboard, or delete it and add your own.
+
+  Every poem on the site can be forked by readers:
+  they edit a copy, and their version waits as a draft
+  until you approve it.
+draft: false

@@ -1,0 +1,17 @@
+{
+  "siteName": "Your Name",
+  "bioIntro": "I write poems and build software. This site keeps both in one place, so the writing and the technical work can be read side by side.",
+  "bio": "Replace this with your own short biography: what you write, what you build, and where you are based. Keep it factual and short.",
+  "patreonUrl": "",
+  "dodoBundleUrl": "",
+  "email": "you@example.com",
+  "githubUrl": "https://github.com/YOUR_GITHUB_USERNAME",
+  "githubOrgUrl": "",
+  "repoUrl": "",
+  "instagramHandles": [],
+  "facebookHandles": [],
+  "threadsHandles": [],
+  "languages": [
+    "English"
+  ]
+}

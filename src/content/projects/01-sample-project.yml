@@ -1,0 +1,7 @@
+name: Sample project
+description: Replace this with a short description of something you built. One or two sentences is plenty.
+contribution: Example entry shipped with the template. Edit or delete it in the dashboard.
+technologies:
+  - Astro
+  - TypeScript
+draft: false
